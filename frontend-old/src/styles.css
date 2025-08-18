@@ -1,0 +1,7 @@
+body{font-family:Inter,Arial,Helvetica,sans-serif;margin:20px}
+.login{max-width:420px;margin:40px auto;padding:20px;border:1px solid #ddd;border-radius:6px}
+.login input{display:block;width:100%;padding:8px;margin:8px 0}
+.app{max-width:900px;margin:20px auto}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #ddd;padding:8px;text-align:left}
+button{padding:6px 10px;border-radius:4px}

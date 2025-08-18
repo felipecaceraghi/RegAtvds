@@ -1,0 +1,26 @@
+{
+  "name": "regatvds-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev --name init",
+    "prisma:studio": "prisma studio",
+    "seed": "ts-node --transpile-only prisma/seed.ts",
+    "vercel-build": "npm --prefix frontend run build && npm --prefix services/auth run build && npm --prefix services/registrations run build && npm --prefix services/reports run build"
+  },
+  "workspaces": [
+    "services/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "prisma": "^5.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0",
+    "@types/node": "^18.0.0",
+    "bcrypt": "^5.1.0",
+    "@prisma/client": "^5.0.0"
+  }
+}

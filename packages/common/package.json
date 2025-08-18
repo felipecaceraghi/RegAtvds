@@ -1,0 +1,12 @@
+{
+  "name": "@regatvds/common",
+  "version": "0.1.0",
+  "main": "prisma.service.js",
+  "types": "prisma.service.ts",
+  "license": "MIT",
+  "files": ["prisma.service.js", "prisma.service.ts"],
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "dotenv": "^16.0.0"
+  }
+}

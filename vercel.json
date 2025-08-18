@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "frontend/dist/**", "use": "@vercel/static" },
+    { "src": "services/auth/dist/main.js", "use": "@vercel/node" },
+    { "src": "services/registrations/dist/main.js", "use": "@vercel/node" },
+    { "src": "services/reports/dist/main.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/auth/(.*)", "dest": "services/auth/dist/main.js" },
+    { "src": "/api/registrations/(.*)", "dest": "services/registrations/dist/main.js" },
+    { "src": "/api/reports/(.*)", "dest": "services/reports/dist/main.js" },
+    { "src": "/(.*)", "dest": "frontend/dist/$1" }
+  ]
+}

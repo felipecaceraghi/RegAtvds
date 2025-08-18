@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  postgres-test:
+    image: postgres:15
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: regatvds_test
+      POSTGRES_PASSWORD: regatvds_test
+      POSTGRES_DB: regatvds_test
+    ports:
+      - "5433:5432"
+    volumes:
+      - test-db-data:/var/lib/postgresql/data
+volumes:
+  test-db-data:
